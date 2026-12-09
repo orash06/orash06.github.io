@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.wolftech.tasks",
+        "sha256_cert_fingerprints": ["4B:88:6B:DA:00:6E:88:C6:6D:A4:D4:74:4F:98:C5:69:7E:C3:32:DB:05:6A:97:D3:33:CD:2A:70:5F:22:0F:75"]
+      }
+    }]
